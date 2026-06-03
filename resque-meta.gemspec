@@ -8,7 +8,6 @@ Gem::Specification.new do |s|
   s.homepage          = "http://github.com/lmarlow/resque-meta"
   s.email             = "lee.marlow@gmail.com"
   s.authors           = [ "Lee Marlow" ]
-  s.has_rdoc          = false
 
   s.files             = %w( README.md Rakefile LICENSE )
   s.files            += Dir.glob("lib/**/*")
